@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSTech.AI Chat Assistant</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>MSTech.AI Assistant</h1>
+            </div>
+            <p class="subtitle">Your guide to mstech.ai services and APIs</p>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2><i class="fas fa-comments"></i> Chat with MS Tech Assistant</h2>
+                <button id="clearChat" class="btn-clear">
+                    <i class="fas fa-trash"></i> Clear Chat
+                </button>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <!-- Initial message -->
+                <div class="message bot-message">
+                    <div class="avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="content">
+                        <div class="sender">MS Tech Assistant</div>
+                        <p>Hello! I'm your MS Tech Assistant. I can help you with:</p>
+                        <ul>
+                            <li>Questions about mstech.ai services</li>
+                            <li>API integration guidance</li>
+                            <li>Code examples and best practices</li>
+                            <li>Troubleshooting assistance</li>
+                        </ul>
+                        <p>How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="suggestions">
+                    <button class="suggestion-btn">What is mstech.ai?</button>
+                    <button class="suggestion-btn">How to get API key?</button>
+                    <button class="suggestion-btn">Pricing plans</button>
+                    <button class="suggestion-btn">Code examples</button>
+                </div>
+                
+                <div class="input-wrapper">
+                    <textarea 
+                        id="userInput" 
+                        placeholder="Type your message here... (Press Shift+Enter for new line, Enter to send)" 
+                        rows="1"></textarea>
+                    <button id="sendButton" class="btn-send">
+                        <i class="fas fa-paper-plane"></i> Send
+                    </button>
+                </div>
+                
+                <div class="status">
+                    <span id="typingIndicator" style="display: none;">
+                        <i class="fas fa-ellipsis-h"></i> Assistant is typing...
+                    </span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by <strong>DeepSeek API</strong> | Official chatbot for <strong>mstech.ai</strong></p>
+            <p class="disclaimer">Responses are AI-generated. For official support, contact contact@mstech.ai</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
